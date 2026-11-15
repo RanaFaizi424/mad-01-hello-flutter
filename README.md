@@ -37,5 +37,4 @@ The five `greetingFor` tests fail until you finish `TODO 2`. This is expected. W
 Replace this picture with your own. Take a screenshot of the app on your phone, name it `screenshot.jpg`, and put it in the top folder of this repository, next to this README.
 
 ## AI note
-
-Replace this line with one sentence that says what you asked AI, or write "I didn't use AI".
+"I didn't use AI".
